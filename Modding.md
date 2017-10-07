@@ -81,7 +81,7 @@ Important Variables:
 
 ## Step 3: Adding Your Mod to the Game
 
-Once you have made your mod, you want to export it to a jar file. Then add a file called mod.txt to your jar containing four, comma-seperated values.
+Once you have made your mod, you want to export it to a jar file. Then add a file called mod.txt in your jar containing four, comma-seperated values.
 ```csv
 <Game Version>,<Mod Name>,<Mod Version>,<Main Class>
 ```
