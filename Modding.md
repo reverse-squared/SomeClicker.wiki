@@ -67,7 +67,17 @@ public class MyHook extends TickHook {
 }
 ```
 
-## Adding Your Mod to the Game
-To add your mod or other people's mods to the game, you must put your jar in the mods folder of the game.
+## Adding the mod to your game
 
-To get started, you need to press the Windows Key + R. This will bring up a run dialog. In here, you need to type in `%appdata%`. After that, find a folder named WeAreDevs. After you have found this, you need to open the folder, then open another folder called JavaClicker, then open another called mods. Drag and drop your jar file in here. Your mod should be loaded automatically. 
+Once you have made your mod, you want to export it to a jar file. Then add a file called mod.txt to your jar containing four, comma-seperated values.
+```csv
+<Game Version>,<Mod Name>,<Mod Version>,<Main Class>
+```
+1. **Game Version** the version id that the game is running. Currently 1
+2. **Mod Name** your mod name
+3. **Mod Version** the version of your mod (example: `1.0.0`)
+4. **Main Class** the class that you want to run (example: `imdaveead.javaclicker.examplemod.ExampleMod`)
+
+## Installing your mod
+
+To Install your mod to the game, navigate to `%appdata%/WeAreDevs/javaclicker/mods/` and place your jar file there. The game will handle the rest of it.
