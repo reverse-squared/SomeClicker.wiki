@@ -81,7 +81,7 @@ Important Variables:
 
 ## Step 3: Adding Your Mod to the Game
 
-Once you have made your mod, you want to export it to a jar file. Then add a file called mod.txt in your jar containing four, comma-seperated values.
+Once you have made your mod, you want to export it to a jar file. Then add a file called mod.txt in your jar containing four, comma-separated values.
 ```csv
 <Game Version>,<Mod Name>,<Mod Version>,<Main Class>
 ```
@@ -90,6 +90,6 @@ Once you have made your mod, you want to export it to a jar file. Then add a fil
 3. **Mod Version** The Version of Your Mod (Example: `1.0.0`)
 4. **Main Class** Your Main Mod Class You Created in Step: 2.1 (Example: `imdaveead.javaclicker.examplemod.ExampleMod`)
 
-## Step 4: Installing Uour mod
+## Step 4: Installing Your mod
 
 To Install your mod to the game, navigate to `%appdata%/WeAreDevs/JavaClicker/mods/` by pressing the Windows Key + R. and typing `%appdata%`, navigating to the `WeAreDevs/JavaClicker/mods/` folder and place your jar file there. The game will handle the rest of it. 
