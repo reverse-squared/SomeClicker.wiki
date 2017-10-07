@@ -77,7 +77,7 @@ Important Variables:
 ```Main.multiplier``` How much to multiply ```Main.perClick``` by.
 
 
-## Adding the mod to your game
+## Adding Your Mod to the Game
 
 Once you have made your mod, you want to export it to a jar file. Then add a file called mod.txt to your jar containing four, comma-seperated values.
 ```csv
