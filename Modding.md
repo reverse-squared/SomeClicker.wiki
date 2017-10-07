@@ -1,6 +1,10 @@
 # Modding
 We don't know why, but we added mod support. This means you can run extra code every tick, add new shop items, and do anything.
 
+# Setting Up Workspace (Eclipse)
+Create a new project, and call it whatever you want. Next, create a package, and call it whatever you want. If you are using Eclipse to make a mod, you need to edit your build path. Right-click your project folder, click Build Path, then select Configure Build Path. If you are not already in the Libraries Tab, select Libraries, and Click Add External JARs... on the right. Next, you need to locate the directory where you saved our game. If you ever move this jar, you will need to repeat this process. After you have selected your jar and added it, you can now hit Apply and Close at the bottom. 
+
+You are now ready to make your mod. 
 ## The Main Mod Class
 To make a mod, create a class extending `Mod` (`com.wearedevs.javaclicker.mod.Mod`). In the constructor of your new class will contain all the code that is run (Registering Handlers and Shop Items).
 
