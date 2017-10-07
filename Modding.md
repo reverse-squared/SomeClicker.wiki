@@ -51,3 +51,8 @@ public class MyHook extends TickHook {
 	
 }
 ```
+
+## Adding Your Mod to the Game
+To add your mod or other people's mods to the game, you must put your jar in the mods folder of the game.
+
+To get started, you need to press the Windows Key + R. This will bring up a run dialog. In here, you need to type in %appdata%. After that, find a folder named WeAreDevs. After you have found this, you need to open the folder, then open another folder called JavaClicker, then open another called mods. Drag and drop your jar file in here. Your mod should be loaded automatically. 
