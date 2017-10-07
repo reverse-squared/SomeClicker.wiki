@@ -14,7 +14,7 @@ We don't know.
 ### IntelliJ
 We also don't know.
 
-## Mod making
+## Developing the Mod
 
 ### The Main Mod Class
 To make a mod, create a class extending `Mod` (`com.wearedevs.javaclicker.mod.Mod`). In the constructor of your new class will contain all the code that is run (Registering Handlers and Shop Items).
@@ -66,6 +66,13 @@ public class MyHook extends TickHook {
 	
 }
 ```
+
+### Refrence
+Important Variables:
+```Main.clicks``` The Amount of Clicks the User Has.
+```Main.perClick``` How Much the User Gets When He or She Clicks
+```Main.multiplier``` How much to multiply ```Main.perClick``` by.
+
 
 ## Adding the mod to your game
 
