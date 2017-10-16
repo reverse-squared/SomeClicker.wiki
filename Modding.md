@@ -108,6 +108,6 @@ Once you have made your mod, you want to export it to a jar file. Then add a fil
 3. **Mod Version** The Version of Your Mod (Example: `1.0.0`)
 4. **Main Class** Your Main Mod Class You Created in Step: 2.1 (Example: `imdaveead.someclicker.examplemod.ExampleMod`)
 
-## Step 4: Installing Your mod
+## Step 4: Installing Your Mod
 
 To Install your mod to the game, navigate to `%appdata%/WeAreDevs/someclicker/mods/` by pressing the Windows Key + R. and typing `%appdata%`, navigating to the `WeAreDevs/someclicker/mods/` folder and place your jar file there. The game will handle the rest of it. 
